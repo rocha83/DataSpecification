@@ -5,6 +5,8 @@ namespace Rochas.Data.Specification.Interfaces
     /// Permite trocar o armazenamento (in-memory, distribuído, composto ou canal)
     /// sem alterar o consumidor.
     /// Implementações vivem na lib Rochas.CacheIndexer.
+    /// Atomicidade/claim e TTL ficam no contrato derivado <see cref="IAtomicCacheProvider"/>,
+    /// detectável por pattern; este contrato base permanece sem quebra.
     /// </summary>
     public interface ICacheProvider
     {

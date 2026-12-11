@@ -15,8 +15,8 @@
     <PackageLicenseFile>GNUv2_License.txt</PackageLicenseFile>
     <PackageIcon>data-icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <Version>1.6.3</Version>
-    <PackageReleaseNotes>v1.6.3 - Contract orchestrator for the Rochas data toolkit. Namespace moved to Rochas.Data.Specification.*. IPersistenceRepository&lt;T&gt; (base persistence contract), IGenericRepository&lt;T&gt; : IPersistenceRepository&lt;T&gt;, IGenericBwoqRepository&lt;T&gt; and IBwoqQueryBuilder&lt;T&gt; exposing the BWOQ grammar (Q/W/G/O/OD). ICacheProvider and [Cacheable]/[Indexable] annotations (IndexSection Title/Body). Replaces Rochas.DapperRepository.Specification (1.5.2).</PackageReleaseNotes>
+    <Version>1.7.0</Version>
+    <PackageReleaseNotes>v1.7.0 - [NEW] IAtomicCacheProvider : ICacheProvider (TryAdd/Exists/TryExpire): opt-in contract for atomic claim + TTL; ICacheProvider unchanged (no breaking change). v1.6.3 - Contract orchestrator for the Rochas data toolkit. Namespace moved to Rochas.Data.Specification.*. IPersistenceRepository&lt;T&gt; (base persistence contract), IGenericRepository&lt;T&gt; : IPersistenceRepository&lt;T&gt;, IGenericBwoqRepository&lt;T&gt; and IBwoqQueryBuilder&lt;T&gt; exposing the BWOQ grammar (Q/W/G/O/OD). ICacheProvider and [Cacheable]/[Indexable] annotations (IndexSection Title/Body). Replaces Rochas.DapperRepository.Specification (1.5.2).</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>
